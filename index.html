@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Slider</title>
+  <link rel="stylesheet" href="./index.css">
+
+</head>
+<body>
+<section class="section">
+    <div class="slider">
+      <img src="./create_a_high_quality_realistic_fashion_product_image (1).jpeg" class="slide active">
+      <img src="./create_a_high_quality_realistic_fashion_product_image (2).jpeg" class="slide">
+      <img src="./create_a_high_quality_realistic_fashion_product_image (3).jpeg" class="slide">
+      <img src="./create_a_high_quality_realistic_product_image_displayed (1).jpeg" class="slide">
+    
+      <button class="prev" onclick="prevSlide()">❮</button>
+      <button class="next" onclick="nextSlide()">❯</button>
+    </div>
+
+    <div class="dots">
+
+    <span class="dot active" onclick="goToSlide(0)"></span>
+    <span class="dot" onclick="goToSlide(1)"></span>
+    <span class="dot" onclick="goToSlide(2)"></span>
+    <span class="dot" onclick="goToSlide(3)"></span>
+    
+    </div>
+</section>
+
+  <script src="./index.js"></script>
+
+
+</body>
+</html>
